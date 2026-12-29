@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_bg">#F3ECE0</color>
+    <color name="cream_card">#FAF6EE</color>
+    <color name="brick_red">#B5381A</color>
+    <color name="flame_orange">#E86A17</color>
+    <color name="flame_gold">#F5B727</color>
+    <color name="ink_dark">#231914</color>
+    <color name="ink_muted">#6E5A4F</color>
+</resources>
