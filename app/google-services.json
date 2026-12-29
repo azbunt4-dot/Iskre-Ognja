@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504959931715",
+    "project_id": "iskre-ognja",
+    "storage_bucket": "iskre-ognja.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504959931715:android:aa9a1ba60a044b88ef4bf6",
+        "android_client_info": {
+          "package_name": "com.iskreognja.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCphFCNkvGIRqb4SScKUAVsQTt7fiDTmrM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
