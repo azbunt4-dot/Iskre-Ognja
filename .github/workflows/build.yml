@@ -19,6 +19,9 @@ jobs:
           java-version: "17"
           distribution: "temurin"
 
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
       - name: Install Pillow for icon generation
         run: python3 -m pip install --quiet pillow
 
@@ -52,8 +55,12 @@ jobs:
               resized.save(out_dir / "ic_launcher_round.png")
           EOF
 
-      - name: Grant execute permission to gradlew
-        run: chmod +x gradlew
+      - name: Ensure Gradle Wrapper exists
+        run: |
+          if [ ! -f gradlew ]; then
+            gradle wrapper --gradle-version 8.9 --distribution-type bin
+          fi
+          chmod +x gradlew
 
       - name: Assemble Debug APK
         run: ./gradlew assembleDebug
