@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Искре Огња</string>
+    <string name="admin_name">Искре Огња</string>
+
+    <string name="profile_title">Ваш профил</string>
+    <string name="profile_name_hint">Унесите име</string>
+    <string name="profile_pick_photo">Изабери слику</string>
+    <string name="profile_save">Сачувај</string>
+
+    <string name="role_admin">Администратор</string>
+    <string name="role_member">Члан канала</string>
+
+    <string name="msg_hint">Напишите поруку...</string>
+    <string name="send">Пошаљи</string>
+    <string name="voice_record">Гласовна</string>
+    <string name="pick_media">Слика / Видео</string>
+    <string name="pick_file">Фајл</string>
+
+    <string name="action_edit">Измени</string>
+    <string name="action_delete">Обриши</string>
+    <string name="edit_title">Измени поруку</string>
+    <string name="save">Сачувај</string>
+    <string name="cancel">Откажи</string>
+
+    <string name="read_only_info">Само администратор може да шаље поруке.</string>
+    <string name="notif_channel_name">Поруке канала</string>
+    <string name="notif_new_message">Нова порука у каналу Искре Огња</string>
+</resources>
